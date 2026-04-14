@@ -1,0 +1,30 @@
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\bin\Debug\AppLocadora.exe.config
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\bin\Debug\AppLocadora.exe
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\bin\Debug\AppLocadora.pdb
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.csproj.AssemblyReference.cache
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.Cliente.resources
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.Properties.Resources.resources
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.csproj.GenerateResource.cache
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.exe
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.pdb
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.exe.config
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.menuPrincipal.resources
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.Login.resources
+C:\Users\Aluno\source\repos\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.frmSplash.resources
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\bin\Debug\AppLocadora.exe.config
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\bin\Debug\AppLocadora.exe
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\bin\Debug\AppLocadora.pdb
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.csproj.AssemblyReference.cache
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.exe.config
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.Cliente.resources
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.frmSplash.resources
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.Login.resources
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.menuPrincipal.resources
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.Properties.Resources.resources
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.csproj.GenerateResource.cache
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.csproj.CoreCompileInputs.cache
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.exe
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.pdb
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.FRMdiario.resources
+D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.FRMreserva.resources
