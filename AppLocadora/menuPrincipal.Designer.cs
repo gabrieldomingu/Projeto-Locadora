@@ -31,7 +31,8 @@
             this.BTNcliente = new System.Windows.Forms.Button();
             this.BTNdiaria = new System.Windows.Forms.Button();
             this.BTNreserva = new System.Windows.Forms.Button();
-            this.BTNvoltar = new System.Windows.Forms.Button();
+            this.BTNveiculo = new System.Windows.Forms.Button();
+            this.BTNfechar = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // BTNcliente
@@ -65,16 +66,29 @@
             this.BTNreserva.TabIndex = 2;
             this.BTNreserva.Text = "Reserva";
             this.BTNreserva.UseVisualStyleBackColor = true;
+            this.BTNreserva.Click += new System.EventHandler(this.BTNreserva_Click);
             // 
-            // BTNvoltar
+            // BTNveiculo
             // 
-            this.BTNvoltar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.BTNvoltar.Location = new System.Drawing.Point(34, 245);
-            this.BTNvoltar.Name = "BTNvoltar";
-            this.BTNvoltar.Size = new System.Drawing.Size(125, 40);
-            this.BTNvoltar.TabIndex = 3;
-            this.BTNvoltar.Text = "Voltar";
-            this.BTNvoltar.UseVisualStyleBackColor = true;
+            this.BTNveiculo.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BTNveiculo.Location = new System.Drawing.Point(34, 249);
+            this.BTNveiculo.Name = "BTNveiculo";
+            this.BTNveiculo.Size = new System.Drawing.Size(125, 41);
+            this.BTNveiculo.TabIndex = 3;
+            this.BTNveiculo.Text = "Veiculo";
+            this.BTNveiculo.UseVisualStyleBackColor = true;
+            this.BTNveiculo.Click += new System.EventHandler(this.BTNveiculo_Click);
+            // 
+            // BTNfechar
+            // 
+            this.BTNfechar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BTNfechar.Location = new System.Drawing.Point(34, 316);
+            this.BTNfechar.Name = "BTNfechar";
+            this.BTNfechar.Size = new System.Drawing.Size(125, 42);
+            this.BTNfechar.TabIndex = 4;
+            this.BTNfechar.Text = "Fechar";
+            this.BTNfechar.UseVisualStyleBackColor = true;
+            this.BTNfechar.Click += new System.EventHandler(this.BTNfechar_Click);
             // 
             // menuPrincipal
             // 
@@ -82,7 +96,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Honeydew;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.BTNvoltar);
+            this.Controls.Add(this.BTNfechar);
+            this.Controls.Add(this.BTNveiculo);
             this.Controls.Add(this.BTNreserva);
             this.Controls.Add(this.BTNdiaria);
             this.Controls.Add(this.BTNcliente);
@@ -97,6 +112,7 @@
         private System.Windows.Forms.Button BTNcliente;
         private System.Windows.Forms.Button BTNdiaria;
         private System.Windows.Forms.Button BTNreserva;
-        private System.Windows.Forms.Button BTNvoltar;
+        private System.Windows.Forms.Button BTNveiculo;
+        private System.Windows.Forms.Button BTNfechar;
     }
 }

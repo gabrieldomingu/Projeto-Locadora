@@ -28,3 +28,20 @@ D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.exe
 D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.pdb
 D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.FRMdiario.resources
 D:\ETEC - 2026\DS\AppLocadoraa\AppLocadora\obj\Debug\AppLocadora.FRMreserva.resources
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\bin\Debug\AppLocadora.exe.config
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\bin\Debug\AppLocadora.exe
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\bin\Debug\AppLocadora.pdb
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.csproj.AssemblyReference.cache
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.exe.config
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.Cliente.resources
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.FRMdiario.resources
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.FRMreserva.resources
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.frmSplash.resources
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.Login.resources
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.menuPrincipal.resources
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.Properties.Resources.resources
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.csproj.GenerateResource.cache
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.exe
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.pdb
+C:\Users\Aluno\Desktop\Projeto-Locadora\AppLocadora\obj\Debug\AppLocadora.FRMveiculo.resources

@@ -15,11 +15,37 @@ namespace AppLocadora
         public FRMreserva()
         {
             InitializeComponent();
+            DesabilitarCampos();
         }
 
         private void BTNnovo_Click(object sender, EventArgs e)
         {
+            HabilitarCampos();
+        }
 
+        private void DesabilitarCampos()
+        {
+            TXTnome.Enabled = false;
+            TXTcodigo.Enabled = false;
+        }
+
+        private void HabilitarCampos()
+        {
+            TXTcodigo.Enabled = true;
+            TXTnome.Enabled = true;
+        }
+
+        private void BTNlimpar_Click(object sender, EventArgs e)
+        {
+            TXTnome.Clear();
+            TXTcodigo.Clear();
+        }
+
+        private void BTNvoltar_Click(object sender, EventArgs e)
+        {
+            menuPrincipal abrir = new menuPrincipal();
+            abrir.Show();
+            this.Hide();
         }
     }
 }

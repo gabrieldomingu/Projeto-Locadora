@@ -59,7 +59,7 @@
             // TMTsplash
             // 
             this.TMTsplash.Enabled = true;
-            this.TMTsplash.Interval = 50;
+            this.TMTsplash.Interval = 15;
             this.TMTsplash.Tick += new System.EventHandler(this.TMTsplash_Tick);
             // 
             // LBLnumero

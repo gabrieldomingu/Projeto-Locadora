@@ -65,6 +65,7 @@
             this.BTNlimpar.TabIndex = 8;
             this.BTNlimpar.Text = "Limpar";
             this.BTNlimpar.UseVisualStyleBackColor = false;
+            this.BTNlimpar.Click += new System.EventHandler(this.BTNlimpar_Click);
             // 
             // BTNnovo
             // 
@@ -90,6 +91,7 @@
             this.BTNvoltar.TabIndex = 9;
             this.BTNvoltar.Text = "Voltar";
             this.BTNvoltar.UseVisualStyleBackColor = false;
+            this.BTNvoltar.Click += new System.EventHandler(this.BTNvoltar_Click);
             // 
             // TXTnome
             // 

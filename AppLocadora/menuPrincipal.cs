@@ -31,5 +31,23 @@ namespace AppLocadora
             this.Hide();
         }
 
+        private void BTNveiculo_Click(object sender, EventArgs e)
+        {
+            FRMveiculo abrir = new FRMveiculo();
+            abrir.Show();
+            this.Hide();
+        }
+
+        private void BTNfechar_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void BTNreserva_Click(object sender, EventArgs e)
+        {
+            FRMreserva abrir = new FRMreserva();
+            abrir.Show();
+            this.Hide();
+        }
     }
 }

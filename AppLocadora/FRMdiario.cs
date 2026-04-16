@@ -15,6 +15,7 @@ namespace AppLocadora
         public FRMdiario()
         {
             InitializeComponent();
+            DesabilitarCampos();
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -22,6 +23,29 @@ namespace AppLocadora
             menuPrincipal abrir = new menuPrincipal();
             abrir.Show();
             this.Hide();
+        }
+
+        private void BTNlimpar_Click(object sender, EventArgs e)
+        {
+            TXTcodigo.Clear();
+            TXTdata.Clear();
+        }
+
+        private void BTNnovo_Click(object sender, EventArgs e)
+        {
+            HabilitarCampos();
+        }
+
+        private void HabilitarCampos()
+        {
+            TXTdata.Enabled = true;
+            TXTcodigo.Enabled = true;
+        }
+
+        private void DesabilitarCampos()
+        {
+            TXTcodigo.Enabled = false;
+            TXTdata.Enabled = false;
         }
     }
 }

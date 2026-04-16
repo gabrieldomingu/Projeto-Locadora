@@ -21,7 +21,6 @@ namespace AppLocadora
         private void BTNnovo_Click(object sender, EventArgs e)
         {
             HabilitarCampos();
-            DesabilitarCampos();
         }
         private void DesabilitarCampos()
         {

@@ -68,11 +68,12 @@
             // 
             // txtsenha
             // 
-            this.txtsenha.Location = new System.Drawing.Point(246, 159);
+            this.txtsenha.Location = new System.Drawing.Point(246, 156);
             this.txtsenha.Name = "txtsenha";
             this.txtsenha.PasswordChar = '*';
             this.txtsenha.Size = new System.Drawing.Size(149, 20);
             this.txtsenha.TabIndex = 3;
+            this.txtsenha.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtsenha_KeyDown);
             // 
             // BTNentrar
             // 
